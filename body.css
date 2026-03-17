@@ -1,0 +1,100 @@
+html{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.page-body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 250px;
+    background-color: white;
+    border-bottom: 2px solid rgb(240, 239, 239);
+}
+.homes-location{
+    margin-top: 10px;
+    margin-left: 100px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: row;
+}
+
+.homes-location button{
+    margin-left: 10px;
+    width: 27px;
+    height: 27px;
+    border: none;
+    border-radius: 14px;
+}
+.homes-location button:hover{
+    background-color: rgb(234, 234, 234);
+    width: 29px;
+    height: 29px;
+    border-radius: 15px;
+    transition: 0.15s;
+}
+.homes-location img{
+    width: 15px;
+    padding-top: 4px;
+}
+
+.homes-location h1{
+    font-size: 22px;
+    color: rgb(41, 41, 41);
+}
+
+.house-images{
+    display: flex;
+    row-gap: 10px;
+    margin-left: 100px;
+    margin-bottom: 50px;
+}
+
+.house-images img{
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-right: 12px;
+}
+.house-image .image-info{
+    font-size: 14px;
+    color: rgb(43, 43, 43);
+    padding-top: 5px;
+    white-space: normal;
+}
+.house-price{
+    font-size: small;
+    color: rgb(136, 136, 136);
+    white-space: normal;
+}
+.info-position{
+    white-space: normal;
+    width: 180px;
+    padding-bottom: 10px;
+}
+
+footer{
+    background-color: whitesmoke;
+    padding-bottom: 1000px;
+}
+
+footer h2{
+    font-size: 22px;
+    color: rgb(41, 41, 41);
+    margin-left: 100px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    padding-top: 30px;
+}
+
+footer .sections{
+    width: 1300px;
+    margin-left: 100px;
+    border-bottom: 1px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
+.sections p{
+    margin-right: 30px;
+    padding-bottom: 15px;
+    color: rgb(136, 136, 136);
+}
